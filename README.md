@@ -32,10 +32,10 @@ Namespaces + Applications (NGINX, Redis)
 
 | Role        | Instance Type |
 |------------|--------------|
-| Master      | t3.micro     |
-| Worker 1    | t3.micro     |
-| Worker 2    | t3.micro     |
-| Jenkins EC2 | t3.small     |
+| Master      | t3.medium    |
+| Worker 1    | t3.medium     |
+| Worker 2    | t3.medium     |
+| Jenkins EC2 | t3.medium     |
 
 ---
 
